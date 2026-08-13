@@ -4,7 +4,7 @@ Complete Upstox Developer API documentation converted to Markdown format for use
 
 ## What's Included
 
-- **91 Markdown files** covering the entire Upstox API surface
+- **119 Markdown files** covering the entire Upstox API surface
 - All REST API endpoints with methods, parameters, request/response formats
 - WebSocket streaming documentation (Market Data Feed V3, Portfolio Stream)
 - Error codes, rate limits, authentication flows
@@ -41,6 +41,13 @@ Complete Upstox Developer API documentation converted to Markdown format for use
 | `23` | Webhook |
 | `24-24c` | Appendix |
 | `25` | API Endpoints Quick Reference |
+| `26` | Agent Quickstart |
+| `27-27f` | Payments (Payins, Payouts, Payout Modes, Request/Modify/Cancel) |
+| `28-28b` | IPO (List, Details) |
+| `29-29d` | Mutual Fund (Orders, SIPs, Holdings) |
+| `30` | Backtesting Guide |
+| `31-31h` | Fundamentals (Profile, Balance Sheet, Cash Flow, Income Statement, Share Holdings, Key Ratios, Corporate Actions, Competitors) |
+| `32-32a` | News |
 
 ## Usage with AI Tools
 

@@ -126,6 +126,52 @@ All endpoints require: `Authorization: Bearer {access_token}`
 | GET | `/v2/expired-instruments/future/contract` | Expired future contracts |
 | GET | `/v2/expired-instruments/historical-candle/{key}/{interval}/{to}/{from}` | Expired candle data |
 
+## Payments
+
+| Method | Endpoint | Description |
+|--------|----------|-------------|
+| GET | `/v2/user/payments/payin` | Get payin transactions |
+| GET | `/v2/user/payments/payout` | Get payout transactions |
+| GET | `/v2/user/payments/payout/modes` | Get payout modes and limits |
+| POST | `/v2/user/payments/payout` | Submit payout (withdrawal) request |
+| PUT | `/v2/user/payments/payout/{transaction_id}` | Modify pending payout request |
+| DELETE | `/v2/user/payments/payout/{transaction_id}` | Cancel pending payout request |
+
+## IPO
+
+| Method | Endpoint | Description |
+|--------|----------|-------------|
+| GET | `/v2/ipos` | Get paginated list of IPOs (open, upcoming, closed, listed) |
+| GET | `/v2/ipos/:id` | Get IPO details by slug ID |
+
+## Mutual Fund
+
+| Method | Endpoint | Description |
+|--------|----------|-------------|
+| GET | `/v2/mf/orders` | Get mutual fund order book |
+| GET | `/v2/mf/orders/:order_id` | Get mutual fund order details |
+| GET | `/v2/mf/sips` | Get active/paused SIP registrations |
+| GET | `/v2/mf/holdings` | Get mutual fund holdings |
+
+## Fundamentals
+
+| Method | Endpoint | Description |
+|--------|----------|-------------|
+| GET | `/v2/fundamentals/:isin/profile` | Get company profile |
+| GET | `/v2/fundamentals/:isin/balance-sheet` | Get balance sheet |
+| GET | `/v2/fundamentals/:isin/cash-flow` | Get cash flow statement |
+| GET | `/v2/fundamentals/:isin/income-statement` | Get income statement |
+| GET | `/v2/fundamentals/:isin/share-holdings` | Get shareholding pattern |
+| GET | `/v2/fundamentals/:isin/key-ratios` | Get key financial ratios |
+| GET | `/v2/fundamentals/:isin/corporate-actions` | Get corporate actions |
+| GET | `/v2/fundamentals/:isin/competitors` | Get competitor instrument keys |
+
+## News
+
+| Method | Endpoint | Description |
+|--------|----------|-------------|
+| GET | `/v2/news` | Get news by instrument keys, positions, or holdings |
+
 ## WebSocket
 
 | Type | Description |
